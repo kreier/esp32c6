@@ -1,8 +1,12 @@
-# esp32-c6
+# esp32c6
+
+![GitHub License](https://img.shields.io/github/license/kreier/esp32c6)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/esp32c6)
+[![Build & Deploy Pages](https://github.com/kreier/esp32-c6/actions/workflows/pages-and-firmware.yml/badge.svg)](https://github.com/kreier/esp32-c6/actions/workflows/pages-and-firmware.yml)
 
 Projects, firmware, and tools for the **ESP32-C6 SuperMini** (RISC-V single-core 2.4 GHz multi-protocol SoC: **Wi-Fi 6 / 802.11ax**, **Bluetooth LE 5.3**, and **IEEE 802.15.4** for **Zigbee** and **Thread / Matter**).
 
-[![Build & Deploy Pages](https://github.com/kreier/esp32-c6/actions/workflows/pages-and-firmware.yml/badge.svg)](https://github.com/kreier/esp32-c6/actions/workflows/pages-and-firmware.yml)
+![pinout](docs/ESP32-C6_SuperMini_pinout.png)
 
 🌐 **Rich Web Studio, SQLite History & USB Flasher:** [https://kreier.github.io/esp32-c6/](https://kreier.github.io/esp32-c6/)
 
@@ -19,6 +23,8 @@ Projects, firmware, and tools for the **ESP32-C6 SuperMini** (RISC-V single-core
 | **BOOT Button** | **GPIO9** (Active LOW, internal pull-up) |
 | **USB Interface** | Native USB Serial/JTAG (`CDC on Boot` enabled) |
 | **Partition Scheme** | `min_spiffs` — Minimal SPIFFS (**1.9 MB × 2 OTA** app slots, 128 KB SPIFFS) |
+
+<img src="docs/esp32c6_SuperMini_front.jpg" width="49%"> <img src="docs/esp32c6_SuperMini_back.jpg" width="49%">
 
 ---
 
