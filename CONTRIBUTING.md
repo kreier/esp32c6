@@ -1,6 +1,6 @@
-# Contributing to esp32-c6
+# Contributing to esp32c6
 
-Thank you for contributing to **esp32-c6**! This repository collects firmware sketches, documentation, and companion web tools for the **ESP32-C6 SuperMini**.
+Thank you for contributing to **esp32c6**! This repository collects firmware sketches, documentation, and companion web tools for the **ESP32-C6 SuperMini**.
 
 ## Repository Conventions
 

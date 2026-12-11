@@ -2,13 +2,13 @@
 
 ![GitHub License](https://img.shields.io/github/license/kreier/esp32c6)
 ![GitHub Release](https://img.shields.io/github/v/release/kreier/esp32c6)
-[![Build & Deploy Pages](https://github.com/kreier/esp32-c6/actions/workflows/pages-and-firmware.yml/badge.svg)](https://github.com/kreier/esp32-c6/actions/workflows/pages-and-firmware.yml)
+[![Build & Deploy Pages](https://github.com/kreier/esp32c6/actions/workflows/pages-and-firmware.yml/badge.svg)](https://github.com/kreier/esp32c6/actions/workflows/pages-and-firmware.yml)
 
 Projects, firmware, and tools for the **ESP32-C6 SuperMini** (RISC-V single-core 2.4 GHz multi-protocol SoC: **Wi-Fi 6 / 802.11ax**, **Bluetooth LE 5.3**, and **IEEE 802.15.4** for **Zigbee** and **Thread / Matter**).
 
 ![pinout](docs/ESP32-C6_SuperMini_pinout.png)
 
-🌐 **Rich Web Studio, SQLite History & USB Flasher:** [https://kreier.github.io/esp32-c6/](https://kreier.github.io/esp32-c6/)
+🌐 **Rich Web Studio, SQLite History & USB Flasher:** [https://kreier.github.io/esp32c6/](https://kreier.github.io/esp32c6/)
 
 ---
 
@@ -48,7 +48,7 @@ Projects, firmware, and tools for the **ESP32-C6 SuperMini** (RISC-V single-core
 - **BOOT Button Config Mode (GPIO9):** Hold the physical **BOOT** button for **3 seconds** at any time (or hold during boot) to enter **Captive Portal Wi-Fi Setup Mode** (`C6-Spectrum-Setup` at `192.168.4.1`) without needing to reflash.
 - **Dual Web Interface:**
   1. **Embedded Dashboard** at `http://c6-scanner.local/` (works offline/standalone directly from the ESP32-C6).
-  2. **SpectraC6 Studio (GitHub Pages)** at [kreier.github.io/esp32-c6](https://kreier.github.io/esp32-c6/) with:
+  2. **SpectraC6 Studio (GitHub Pages)** at [kreier.github.io/esp32c6](https://kreier.github.io/esp32c6/) with:
      - **SQLite (`sql.js` + IndexedDB)** local database storing Wi-Fi AP history (`first_seen`, `last_seen`, peak RSSI) and Xiaomi/Qingping/ATC environmental sensor time-series (temperature, humidity, battery charts).
      - **USB Web Flasher** (`esp-web-tools`) to flash the latest release directly from Chrome/Edge.
      - **Live Web Serial Bridge**, **Direct LAN HTTP Polling**, and **JSON Export/Import**.
@@ -61,7 +61,7 @@ Projects, firmware, and tools for the **ESP32-C6 SuperMini** (RISC-V single-core
 ## Repository Structure
 
 ```text
-esp32-c6/
+esp32c6/
 ├── .github/workflows/       # CI: compile firmware, publish GitHub Releases & Pages
 ├── docs/
 │   ├── README.md            # Hardware & architecture overview
@@ -81,7 +81,7 @@ esp32-c6/
 ## Quick Start
 
 ### Option A: Flash via Browser (USB Web Flasher)
-1. Open [https://kreier.github.io/esp32-c6/](https://kreier.github.io/esp32-c6/) in Chrome or Edge.
+1. Open [https://kreier.github.io/esp32c6/](https://kreier.github.io/esp32c6/) in Chrome or Edge.
 2. Connect your ESP32-C6 SuperMini via USB-C.
 3. Click **Install SpectraC6 Firmware** under the **USB Flasher** tab.
 

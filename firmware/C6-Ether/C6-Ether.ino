@@ -18,15 +18,15 @@ extern "C" {
 }
 
 // ===================== CONFIGURATION =====================
-#define FIRMWARE_VERSION "0.3.0"
+#define FIRMWARE_VERSION "0.4.0"
 #define RGB_LED_PIN      8     // ESP32-C6 SuperMini onboard WS2812 RGB LED
 #define BOOT_BTN_PIN     9     // ESP32-C6 SuperMini BOOT button (active LOW)
 #define BOOT_HOLD_MS     3000  // Hold BOOT for 3s to enter Wi-Fi Config Portal
 
 const char* MDNS_HOST          = "c6-scanner";        // http://c6-scanner.local
 const char* AP_SETUP_SSID      = "C6-Spectrum-Setup"; // Captive portal SSID
-const char* OTA_GITHUB_URL     = "https://github.com/kreier/esp32-c6/releases/latest/download/SpectraC6.ino.bin";
-const char* OTA_PAGES_URL      = "https://kreier.github.io/esp32-c6/firmware/SpectraC6.ino.bin";
+const char* OTA_GITHUB_URL     = "https://github.com/kreier/esp32c6/releases/latest/download/SpectraC6.ino.bin";
+const char* OTA_PAGES_URL      = "https://kreier.github.io/esp32c6/firmware/SpectraC6.ino.bin";
 
 const uint32_t WIFI_DWELL_MS     = 220;   // ~2.9s for Wi-Fi CH 1-13
 const uint32_t BLE_SCAN_TIME_SEC = 4;     // 4s BLE scan
@@ -1153,13 +1153,13 @@ const char INDEX_HTML[] PROGMEM = R"rawliteral(
 </head>
 <body>
   <header>
-    <h1>SpectraC6 &bull; 2.4 GHz Monitor <span id="verTag" class="mono" style="color:var(--muted);">v0.3.0</span></h1>
+    <h1>SpectraC6 &bull; 2.4 GHz Monitor <span id="verTag" class="mono" style="color:var(--muted);">v0.4.0</span></h1>
     <div class="controls">
       <span id="status">Loading...</span>
       <button class="btn" id="btnScan" onclick="triggerScan(true)">Scan Now (Active)</button>
       <button class="btn btn-sec" id="btnMode" onclick="toggleMode()">Mode: Passive</button>
       <a class="btn btn-sec" href="/api/export" download="spectrac6-export.json">Export Full JSON</a>
-      <a class="btn btn-gh" href="https://kreier.github.io/esp32-c6/" target="_blank" rel="noopener">Rich Studio (SQLite &amp; USB Flash)</a>
+      <a class="btn btn-gh" href="https://kreier.github.io/esp32c6/" target="_blank" rel="noopener">Rich Studio (SQLite &amp; USB Flash)</a>
       <button class="btn btn-ota" id="btnOta" onclick="triggerGithubOta()">Update Firmware</button>
       <a class="btn btn-sec" href="/wifi">Wi-Fi Setup</a>
     </div>
@@ -1216,7 +1216,7 @@ const char INDEX_HTML[] PROGMEM = R"rawliteral(
         <input type="file" id="binFile" accept=".bin" required>
         <button class="btn btn-sec" type="submit">Upload .bin OTA</button>
       </form>
-      <a class="btn btn-gh" href="https://kreier.github.io/esp32-c6/#flash" target="_blank" rel="noopener">USB Web Flasher (min_spiffs 1.9MB)</a>
+      <a class="btn btn-gh" href="https://kreier.github.io/esp32c6/#flash" target="_blank" rel="noopener">USB Web Flasher (min_spiffs 1.9MB)</a>
     </div>
     <p id="otaMsg" class="mono" style="margin-top:10px;color:var(--muted);">Hold BOOT (GPIO9) for 3s anytime to open Wi-Fi Setup AP.</p>
   </div>

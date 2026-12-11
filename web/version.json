@@ -1,9 +1,9 @@
 {
   "app": "SpectraC6",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "board": "esp32-c6-supermini",
   "partition": "min_spiffs",
-  "bin_url": "https://github.com/kreier/esp32-c6/releases/latest/download/SpectraC6.ino.bin",
-  "pages_bin_url": "https://kreier.github.io/esp32-c6/firmware/SpectraC6.ino.bin",
-  "built_at": "2026-12-03T00:00:00Z"
+  "bin_url": "https://github.com/kreier/esp32c6/releases/latest/download/SpectraC6.ino.bin",
+  "pages_bin_url": "https://kreier.github.io/esp32c6/firmware/SpectraC6.ino.bin",
+  "built_at": "2026-12-11T00:00:00Z"
 }

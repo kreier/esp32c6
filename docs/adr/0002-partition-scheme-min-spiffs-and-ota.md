@@ -12,7 +12,7 @@ The ESP32-C6 SuperMini ships with 4 MB of flash. The default ESP32 partition sch
 1. **Standardize on `min_spiffs` (`PartitionScheme=min_spiffs`, `FlashSize=4M`):**
    - Allocates **1,966,080 bytes (~1.9 MB)** each for `app0` and `app1` OTA slots, plus `nvs`, `otadata`, and a small `spiffs` partition.
 2. **Provide Two Firmware Update Mechanisms:**
-   - **Direct GitHub Releases OTA (from C6 Web Portal):** The **"Update Firmware"** button triggers `POST /api/ota/github`, where the ESP32-C6 checks GitHub Releases (`https://kreier.github.io/esp32-c6/version.json` / `https://github.com/kreier/esp32-c6/releases/latest/download/SpectraC6.ino.bin`) using `WiFiClientSecure` (`setInsecure()` or bundled root CA / redirect handling) and `HTTPUpdate` to flash into the inactive OTA slot and reboot.
+   - **Direct GitHub Releases OTA (from C6 Web Portal):** The **"Update Firmware"** button triggers `POST /api/ota/github`, where the ESP32-C6 checks GitHub Releases (`https://kreier.github.io/esp32c6/version.json` / `https://github.com/kreier/esp32c6/releases/latest/download/SpectraC6.ino.bin`) using `WiFiClientSecure` (`setInsecure()` or bundled root CA / redirect handling) and `HTTPUpdate` to flash into the inactive OTA slot and reboot.
    - **Manual `.bin` Upload OTA:** `POST /api/ota/upload` via `Update.h` for offline/LAN testing of local builds.
    - **Browser USB Web Flasher (`esp-web-tools`):** Integrated on GitHub Pages for initial provisioning (switching a device from default 1.25 MB partition table to `min_spiffs` 1.9 MB requires a one-time USB flash of bootloader + partition table + app) or recovery.
 

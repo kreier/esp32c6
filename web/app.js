@@ -392,12 +392,12 @@
     const b1 = Math.floor(nowS / 600) * 600 - 600;
     const demo = {
       app: 'SpectraC6',
-      version: '0.3.0',
+      version: '0.4.0',
       utc: true,
       ts: nowS,
       snapshot: {
         app: 'SpectraC6',
-        version: '0.3.0',
+        version: '0.4.0',
         scan_mode: 'passive',
         mode: 'Demo Simulation',
         uptime_s: 1428,
