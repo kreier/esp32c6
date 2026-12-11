@@ -1,0 +1,503 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208.252 298.331" width="208.252" height="298.331"><title>ESP32-C6 Super Mini board illustration - espboards.dev</title><desc>(c) 2026 espboards.dev. Licensed CC BY-NC 4.0: https://creativecommons.org/licenses/by-nc/4.0/</desc><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#"><cc:Work rdf:about=""><dc:title>ESP32-C6 Super Mini board illustration - espboards.dev</dc:title><dc:date>2026</dc:date><dc:creator><cc:Agent><dc:title>espboards.dev</dc:title></cc:Agent></dc:creator><dc:rights><cc:Agent><dc:title>espboards.dev</dc:title></cc:Agent></dc:rights><dc:source>https://espboards.dev/esp32/esp32-c6-super-mini/</dc:source><dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/><cc:license rdf:resource="https://creativecommons.org/licenses/by-nc/4.0/"/></cc:Work><cc:License rdf:about="https://creativecommons.org/licenses/by-nc/4.0/"><cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/><cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/><cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/><cc:requires rdf:resource="http://creativecommons.org/ns#Notice"/><cc:requires rdf:resource="http://creativecommons.org/ns#Attribution"/><cc:prohibits rdf:resource="http://creativecommons.org/ns#CommercialUse"/></cc:License></rdf:RDF></metadata><defs>
+    <linearGradient id="nodemcu-32s-linearGradient69393">
+      <stop style="stop-color:#605543;stop-opacity:1;" offset="0" id="nodemcu-32s-stop69389"></stop>
+      <stop style="stop-color:#959692;stop-opacity:1" offset="1" id="nodemcu-32s-stop69391"></stop>
+    </linearGradient>
+    <linearGradient id="nodemcu-32s-linearGradient69137">
+      <stop style="stop-color:#999890;stop-opacity:1;" offset="0" id="nodemcu-32s-stop69133"></stop>
+      <stop style="stop-color:#999890;stop-opacity:0;" offset="1" id="nodemcu-32s-stop69135"></stop>
+    </linearGradient>
+    <linearGradient id="nodemcu-32s-linearGradient69065">
+      <stop style="stop-color:#605543;stop-opacity:1;" offset="0" id="nodemcu-32s-stop69061"></stop>
+      <stop style="stop-color:#605543;stop-opacity:0;" offset="1" id="nodemcu-32s-stop69063"></stop>
+    </linearGradient>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter49800" x="-0.15475245" y="-0.057237213" width="1.2956877" height="1.1298058">
+      <feOffset dy="3" dx="3" id="nodemcu-32s-feOffset49790"></feOffset>
+      <feGaussianBlur stdDeviation="3" result="blur" id="nodemcu-32s-feGaussianBlur49792"></feGaussianBlur>
+      <feFlood flood-color="rgb(0,0,0)" flood-opacity="0.40037243947858475" result="flood" id="nodemcu-32s-feFlood49794"></feFlood>
+      <feComposite in="flood" in2="SourceGraphic" operator="in" result="composite" id="nodemcu-32s-feComposite49796"></feComposite>
+      <feBlend in="blur" in2="composite" mode="normal" id="nodemcu-32s-feBlend49798"></feBlend>
+    </filter>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient69067" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919" gradientUnits="userSpaceOnUse"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient69139" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253" gradientUnits="userSpaceOnUse"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient69323" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" gradientUnits="userSpaceOnUse"></radialGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78643" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78645" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78647" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78649" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78651" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78653" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78655" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78657" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78659" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78661" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78663" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78665" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78667" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78669" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78671" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78673" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78675" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78677" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78679" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78681" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78683" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78685" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78687" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78689" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78691" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78693" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78695" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78697" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78699" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78701" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78703" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78705" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78707" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78709" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78711" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78713" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78715" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78717" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78719" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78721" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78723" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78725" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78727" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78729" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78731" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78733" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78735" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78737" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78739" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78741" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78743" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient78745" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient78747" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient78749" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79040" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79042" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79044" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79046" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79048" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79050" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79052" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79054" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79056" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79058" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79060" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79062" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79064" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79066" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79068" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79070" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79072" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79074" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79076" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79078" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79080" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79082" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79084" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79086" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79088" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79090" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79092" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79094" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79096" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79098" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79100" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79102" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79104" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79106" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79108" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79110" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79112" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79114" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79116" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79118" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79120" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79122" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79124" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79126" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79128" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79130" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79132" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79134" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79136" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79138" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79140" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79142" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79144" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79146" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <radialGradient href="#nodemcu-32s-linearGradient69393" id="nodemcu-32s-radialGradient79148" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,1.0076922,0,0.52478915)" cx="-150.30165" cy="-68.223351" fx="-150.30165" fy="-68.223351" r="10.168141"></radialGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69065" id="nodemcu-32s-linearGradient79150" gradientUnits="userSpaceOnUse" x1="-230.43541" y1="107.79695" x2="-230.71252" y2="103.79919"></linearGradient>
+    <linearGradient href="#nodemcu-32s-linearGradient69137" id="nodemcu-32s-linearGradient79152" gradientUnits="userSpaceOnUse" x1="191.84773" y1="-190.07961" x2="197.23093" y2="-191.39253"></linearGradient>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79154" x="-0.52092297" y="-0.34550991" width="2.0418459" height="1.6910198">
+      <feGaussianBlur stdDeviation="1.7827308" id="nodemcu-32s-feGaussianBlur79156"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79158" x="-0.54883601" y="-0.36402365" width="2.097672" height="1.7280473">
+      <feGaussianBlur stdDeviation="1.8782563" id="nodemcu-32s-feGaussianBlur79160"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79162" x="-0.67630642" y="-0.44857029" width="2.3526128" height="1.8971406">
+      <feGaussianBlur stdDeviation="2.3144925" id="nodemcu-32s-feGaussianBlur79164"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79166" x="-0.53860153" y="-0.35723548" width="2.0772031" height="1.714471">
+      <feGaussianBlur stdDeviation="1.8432313" id="nodemcu-32s-feGaussianBlur79168"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79170" x="-0.33983288" y="-0.22539922" width="1.6796658" height="1.4507984">
+      <feGaussianBlur stdDeviation="1.1629945" id="nodemcu-32s-feGaussianBlur79172"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79174" x="-0.32780433" y="-0.2174211" width="1.6556087" height="1.4348422">
+      <feGaussianBlur stdDeviation="1.1218298" id="nodemcu-32s-feGaussianBlur79176"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79178" x="-0.33178978" y="-0.22006451" width="1.6635796" height="1.440129">
+      <feGaussianBlur stdDeviation="1.135469" id="nodemcu-32s-feGaussianBlur79180"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79182" x="-0.33983288" y="-0.22539922" width="1.6796658" height="1.4507984">
+      <feGaussianBlur stdDeviation="1.1629945" id="nodemcu-32s-feGaussianBlur79184"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79186" x="-0.29868125" y="-0.19810478" width="1.5973625" height="1.3962096">
+      <feGaussianBlur stdDeviation="1.0221631" id="nodemcu-32s-feGaussianBlur79188"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79190" x="-0.35002222" y="-0.23215745" width="1.7000444" height="1.4643149">
+      <feGaussianBlur stdDeviation="1.197865" id="nodemcu-32s-feGaussianBlur79192"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79194" x="-0.38363946" y="-0.25445458" width="1.7672789" height="1.5089092">
+      <feGaussianBlur stdDeviation="1.3129117" id="nodemcu-32s-feGaussianBlur79196"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79198" x="-0.33983288" y="-0.22539922" width="1.6796658" height="1.4507984">
+      <feGaussianBlur stdDeviation="1.1629945" id="nodemcu-32s-feGaussianBlur79200"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79202" x="-0.35002222" y="-0.23215745" width="1.7000444" height="1.4643149">
+      <feGaussianBlur stdDeviation="1.197865" id="nodemcu-32s-feGaussianBlur79204"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79206" x="-0.34389058" y="-0.22809054" width="1.6877812" height="1.4561811">
+      <feGaussianBlur stdDeviation="1.1768809" id="nodemcu-32s-feGaussianBlur79208"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79312" x="-0.47442533" y="-0.31466966" width="1.9488507" height="1.6293393">
+      <feGaussianBlur stdDeviation="1.623604" id="nodemcu-32s-feGaussianBlur79314"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79324" x="-0.47442533" y="-0.31466966" width="1.9488507" height="1.6293393">
+      <feGaussianBlur stdDeviation="1.623604" id="nodemcu-32s-feGaussianBlur79326"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79332" x="-0.38579172" y="-0.2558821" width="1.7715834" height="1.5117642">
+      <feGaussianBlur stdDeviation="1.3202773" id="nodemcu-32s-feGaussianBlur79334"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter79336" x="-0.46728226" y="-0.30993191" width="1.9345645" height="1.6198638">
+      <feGaussianBlur stdDeviation="1.5991586" id="nodemcu-32s-feGaussianBlur79338"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80659" x="-74.299193" y="-0.24911109" width="149.59839" height="1.4982222">
+      <feGaussianBlur stdDeviation="0.9671606" id="nodemcu-32s-feGaussianBlur80661"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80663" x="-78.498471" y="-0.26921454" width="157.99694" height="1.5384291">
+      <feGaussianBlur stdDeviation="1.0453721" id="nodemcu-32s-feGaussianBlur80665"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80724" x="-1.8194364" y="-0.22374897" width="4.6960103" height="1.4354023">
+      <feGaussianBlur stdDeviation="0.6496973" id="nodemcu-32s-feGaussianBlur80726"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80766" x="-1.8649946" y="-0.22997006" width="4.7871267" height="1.4478445">
+      <feGaussianBlur stdDeviation="0.67054188" id="nodemcu-32s-feGaussianBlur80768"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80808" x="-1.8194364" y="-0.22374897" width="4.6960103" height="1.4354023">
+      <feGaussianBlur stdDeviation="0.6496973" id="nodemcu-32s-feGaussianBlur80810"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80812" x="-1.6303299" y="-0.19792597" width="4.3177973" height="1.3837563">
+      <feGaussianBlur stdDeviation="0.56317399" id="nodemcu-32s-feGaussianBlur80814"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80816" x="-74.299193" y="-0.24911109" width="149.59839" height="1.4982222">
+      <feGaussianBlur stdDeviation="0.9671606" id="nodemcu-32s-feGaussianBlur80818"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80820" x="-72.935714" y="-0.24258363" width="146.87143" height="1.4851673">
+      <feGaussianBlur stdDeviation="0.9417658" id="nodemcu-32s-feGaussianBlur80822"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80824" x="-80.175606" y="-0.27724359" width="161.35121" height="1.5544872">
+      <feGaussianBlur stdDeviation="1.0766088" id="nodemcu-32s-feGaussianBlur80826"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80828" x="-79.214219" y="-0.27264109" width="159.42844" height="1.5452822">
+      <feGaussianBlur stdDeviation="1.0587029" id="nodemcu-32s-feGaussianBlur80830"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80870" x="-1.5543895" y="-0.1875561" width="4.1659165" height="1.3630165">
+      <feGaussianBlur stdDeviation="0.52842845" id="nodemcu-32s-feGaussianBlur80872"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80874" x="-1.8194364" y="-0.22374897" width="4.6960103" height="1.4354023">
+      <feGaussianBlur stdDeviation="0.6496973" id="nodemcu-32s-feGaussianBlur80876"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80916" x="-77.787254" y="-0.26580969" width="156.57451" height="1.5316194">
+      <feGaussianBlur stdDeviation="1.0321257" id="nodemcu-32s-feGaussianBlur80918"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80920" x="-65.760822" y="-0.20823485" width="132.52164" height="1.4164697">
+      <feGaussianBlur stdDeviation="0.80813345" id="nodemcu-32s-feGaussianBlur80922"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80924" x="-68.091487" y="-0.21939258" width="137.18297" height="1.4387852">
+      <feGaussianBlur stdDeviation="0.85154203" id="nodemcu-32s-feGaussianBlur80926"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80928" x="-78.73655" y="-0.27035431" width="158.4731" height="1.5407086">
+      <feGaussianBlur stdDeviation="1.0498063" id="nodemcu-32s-feGaussianBlur80930"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80932" x="-74.987737" y="-0.2524074" width="150.97547" height="1.5048148">
+      <feGaussianBlur stdDeviation="0.97998469" id="nodemcu-32s-feGaussianBlur80934"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80936" x="-76.145385" y="-0.25794948" width="153.29077" height="1.515899">
+      <feGaussianBlur stdDeviation="1.0015459" id="nodemcu-32s-feGaussianBlur80938"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80978" x="-2.1367453" y="-0.26707835" width="5.3306282" height="1.522061">
+      <feGaussianBlur stdDeviation="0.79487799" id="nodemcu-32s-feGaussianBlur80980"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80982" x="-2.3690022" y="-0.29879365" width="5.7951419" height="1.5854916">
+      <feGaussianBlur stdDeviation="0.90114422" id="nodemcu-32s-feGaussianBlur80984"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80986" x="-1.9582689" y="-0.24270693" width="4.9736754" height="1.4733182">
+      <feGaussianBlur stdDeviation="0.71321842" id="nodemcu-32s-feGaussianBlur80988"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80990" x="-1.9979826" y="-0.24812993" width="5.0531027" height="1.4841642">
+      <feGaussianBlur stdDeviation="0.73138886" id="nodemcu-32s-feGaussianBlur80992"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80994" x="-2.1367453" y="-0.26707835" width="5.3306282" height="1.522061">
+      <feGaussianBlur stdDeviation="0.79487799" id="nodemcu-32s-feGaussianBlur80996"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter80998" x="-2.3336745" y="-0.29396957" width="5.7244866" height="1.5758435">
+      <feGaussianBlur stdDeviation="0.88498052" id="nodemcu-32s-feGaussianBlur81000"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82153" x="-88.672915" y="-0.31792326" width="178.34583" height="1.6358465">
+      <feGaussianBlur stdDeviation="1.2348711" id="nodemcu-32s-feGaussianBlur82155"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82157" x="-85.355159" y="-0.30203997" width="171.71032" height="1.6040799">
+      <feGaussianBlur stdDeviation="1.173078" id="nodemcu-32s-feGaussianBlur82159"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82199" x="-1.9346806" y="-0.23948587" width="4.9264987" height="1.4668761">
+      <feGaussianBlur stdDeviation="0.70242586" id="nodemcu-32s-feGaussianBlur82201"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82203" x="-2.2553564" y="-0.28327502" width="5.5678504" height="1.5544544">
+      <feGaussianBlur stdDeviation="0.84914704" id="nodemcu-32s-feGaussianBlur82205"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82207" x="-79.453809" y="-0.27378809" width="159.90762" height="1.5475762">
+      <feGaussianBlur stdDeviation="1.0631653" id="nodemcu-32s-feGaussianBlur82209"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82211" x="-77.080568" y="-0.26242653" width="155.16114" height="1.5248531">
+      <feGaussianBlur stdDeviation="1.0189637" id="nodemcu-32s-feGaussianBlur82213"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82253" x="-2.1284228" y="-0.2659419" width="5.3139832" height="1.5197881">
+      <feGaussianBlur stdDeviation="0.79107019" id="nodemcu-32s-feGaussianBlur82255"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82257" x="-2.0789082" y="-0.25918055" width="5.2149541" height="1.5062654">
+      <feGaussianBlur stdDeviation="0.76841542" id="nodemcu-32s-feGaussianBlur82259"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82261" x="-79.214219" y="-0.27264109" width="159.42844" height="1.5452822">
+      <feGaussianBlur stdDeviation="1.0587029" id="nodemcu-32s-feGaussianBlur82263"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82265" x="-79.9345" y="-0.27608933" width="160.869" height="1.5521787">
+      <feGaussianBlur stdDeviation="1.0721182" id="nodemcu-32s-feGaussianBlur82267"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82269" x="-89.450633" y="-0.32164647" width="179.90127" height="1.6432929">
+      <feGaussianBlur stdDeviation="1.2493562" id="nodemcu-32s-feGaussianBlur82271"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82311" x="-79.453809" y="-0.27378809" width="159.90762" height="1.5475762">
+      <feGaussianBlur stdDeviation="1.0631653" id="nodemcu-32s-feGaussianBlur82313"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82315" x="-80.175606" y="-0.27724359" width="161.35121" height="1.5544872">
+      <feGaussianBlur stdDeviation="1.0766088" id="nodemcu-32s-feGaussianBlur82317"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82319" x="-74.299193" y="-0.24911109" width="149.59839" height="1.4982222">
+      <feGaussianBlur stdDeviation="0.9671606" id="nodemcu-32s-feGaussianBlur82321"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82323" x="-72.710231" y="-0.24150416" width="146.42046" height="1.4830083">
+      <feGaussianBlur stdDeviation="0.93756618" id="nodemcu-32s-feGaussianBlur82325"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82327" x="-69.388452" y="-0.22560161" width="139.7769" height="1.4512032">
+      <feGaussianBlur stdDeviation="0.87569805" id="nodemcu-32s-feGaussianBlur82329"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82331" x="-69.824806" y="-0.2276906" width="140.64961" height="1.4553812">
+      <feGaussianBlur stdDeviation="0.88382513" id="nodemcu-32s-feGaussianBlur82333"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82335" x="-69.388452" y="-0.22560161" width="139.7769" height="1.4512032">
+      <feGaussianBlur stdDeviation="0.87569805" id="nodemcu-32s-feGaussianBlur82337"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82339" x="-73.388194" y="-0.24474981" width="147.77639" height="1.4894996">
+      <feGaussianBlur stdDeviation="0.9501932" id="nodemcu-32s-feGaussianBlur82341"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82343" x="-67.024537" y="-0.2142847" width="135.04907" height="1.4285694">
+      <feGaussianBlur stdDeviation="0.83167009" id="nodemcu-32s-feGaussianBlur82345"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82347" x="-1.7159313" y="-0.20961507" width="4.4890002" height="1.4071345">
+      <feGaussianBlur stdDeviation="0.60233987" id="nodemcu-32s-feGaussianBlur82349"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82351" x="-1.8497286" y="-0.22788545" width="4.7565947" height="1.4436752">
+      <feGaussianBlur stdDeviation="0.66355712" id="nodemcu-32s-feGaussianBlur82353"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82355" x="-1.8649946" y="-0.22997006" width="4.7871267" height="1.4478445">
+      <feGaussianBlur stdDeviation="0.67054188" id="nodemcu-32s-feGaussianBlur82357"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82359" x="-1.7524478" y="-0.2146015" width="4.5620331" height="1.4171073">
+      <feGaussianBlur stdDeviation="0.61904753" id="nodemcu-32s-feGaussianBlur82361"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82363" x="-1.7524478" y="-0.2146015" width="4.5620331" height="1.4171073">
+      <feGaussianBlur stdDeviation="0.61904753" id="nodemcu-32s-feGaussianBlur82365"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82367" x="-1.8119133" y="-0.22272167" width="4.6809641" height="1.4333477">
+      <feGaussianBlur stdDeviation="0.6462552" id="nodemcu-32s-feGaussianBlur82369"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82371" x="-1.8119133" y="-0.22272167" width="4.6809641" height="1.4333477">
+      <feGaussianBlur stdDeviation="0.6462552" id="nodemcu-32s-feGaussianBlur82373"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82375" x="-1.5955118" y="-0.19317146" width="4.2481611" height="1.3742473">
+      <feGaussianBlur stdDeviation="0.54724343" id="nodemcu-32s-feGaussianBlur82377"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82379" x="-1.6514605" y="-0.20081141" width="4.3600586" height="1.3895272">
+      <feGaussianBlur stdDeviation="0.57284204" id="nodemcu-32s-feGaussianBlur82381"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82383" x="-1.7598111" y="-0.21560697" width="4.5767597" height="1.4191183">
+      <feGaussianBlur stdDeviation="0.62241649" id="nodemcu-32s-feGaussianBlur82385"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82387" x="-1.8194364" y="-0.22374897" width="4.6960103" height="1.4354023">
+      <feGaussianBlur stdDeviation="0.6496973" id="nodemcu-32s-feGaussianBlur82389"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82391" x="-1.919055" y="-0.23735216" width="4.8952476" height="1.4626087">
+      <feGaussianBlur stdDeviation="0.69527654" id="nodemcu-32s-feGaussianBlur82393"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82395" x="-75.912845" y="-0.25683623" width="152.82569" height="1.5136725">
+      <feGaussianBlur stdDeviation="0.99721486" id="nodemcu-32s-feGaussianBlur82397"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82399" x="-70.924508" y="-0.23295526" width="142.84902" height="1.4659105">
+      <feGaussianBlur stdDeviation="0.90430708" id="nodemcu-32s-feGaussianBlur82401"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82403" x="-79.9345" y="-0.27608933" width="160.869" height="1.5521787">
+      <feGaussianBlur stdDeviation="1.0721182" id="nodemcu-32s-feGaussianBlur82405"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82407" x="-76.145385" y="-0.25794948" width="153.29077" height="1.515899">
+      <feGaussianBlur stdDeviation="1.0015459" id="nodemcu-32s-feGaussianBlur82409"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82411" x="-1.8803404" y="-0.23206558" width="4.8178184" height="1.4520355">
+      <feGaussianBlur stdDeviation="0.67756321" id="nodemcu-32s-feGaussianBlur82413"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter82415" x="-1.8345425" y="-0.22581175" width="4.7262226" height="1.4395278">
+      <feGaussianBlur stdDeviation="0.65660892" id="nodemcu-32s-feGaussianBlur82417"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter83646" x="-64.928428" y="-0.20424988" width="130.85686" height="1.4084998">
+      <feGaussianBlur stdDeviation="0.79263005" id="nodemcu-32s-feGaussianBlur83648"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter83650" x="-61.282406" y="-0.18679506" width="123.56481" height="1.3735901">
+      <feGaussianBlur stdDeviation="0.72472291" id="nodemcu-32s-feGaussianBlur83652"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter83654" x="-87.386773" y="-0.31176603" width="175.77355" height="1.6235321">
+      <feGaussianBlur stdDeviation="1.2109168" id="nodemcu-32s-feGaussianBlur83656"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter83658" x="-70.924508" y="-0.23295526" width="142.84902" height="1.4659105">
+      <feGaussianBlur stdDeviation="0.90430708" id="nodemcu-32s-feGaussianBlur83660"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter83662" x="-71.813339" y="-0.23721042" width="144.62668" height="1.4744208">
+      <feGaussianBlur stdDeviation="0.92086155" id="nodemcu-32s-feGaussianBlur83664"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter83666" x="-71.590377" y="-0.23614302" width="144.18075" height="1.472286">
+      <feGaussianBlur stdDeviation="0.91670886" id="nodemcu-32s-feGaussianBlur83668"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter84871" x="-99.808131" y="-0.37123153" width="200.61626" height="1.7424631">
+      <feGaussianBlur stdDeviation="1.4422645" id="nodemcu-32s-feGaussianBlur84873"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter84875" x="-85.784088" y="-0.30409341" width="172.56818" height="1.6081868">
+      <feGaussianBlur stdDeviation="1.1810668" id="nodemcu-32s-feGaussianBlur84877"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter84879" x="-83.098964" y="-0.29123875" width="167.19793" height="1.5824775">
+      <feGaussianBlur stdDeviation="1.1310563" id="nodemcu-32s-feGaussianBlur84881"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter84883" x="-77.902956" y="-0.2663636" width="156.80591" height="1.5327272">
+      <feGaussianBlur stdDeviation="1.0342806" id="nodemcu-32s-feGaussianBlur84885"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86096" x="-0.5060047" y="-0.33561515" width="2.0120094" height="1.6712303">
+      <feGaussianBlur stdDeviation="1.7316767" id="nodemcu-32s-feGaussianBlur86098"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86100" x="-0.36246905" y="-0.24041299" width="1.7249381" height="1.480826">
+      <feGaussianBlur stdDeviation="1.2404612" id="nodemcu-32s-feGaussianBlur86102"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86104" x="-0.36246905" y="-0.24041299" width="1.7249381" height="1.480826">
+      <feGaussianBlur stdDeviation="1.2404612" id="nodemcu-32s-feGaussianBlur86106"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86108" x="-0.36246905" y="-0.24041299" width="1.7249381" height="1.480826">
+      <feGaussianBlur stdDeviation="1.2404612" id="nodemcu-32s-feGaussianBlur86110"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86112" x="-0.36246905" y="-0.24041299" width="1.7249381" height="1.480826">
+      <feGaussianBlur stdDeviation="1.2404612" id="nodemcu-32s-feGaussianBlur86114"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86116" x="-0.36246905" y="-0.24041299" width="1.7249381" height="1.480826">
+      <feGaussianBlur stdDeviation="1.2404612" id="nodemcu-32s-feGaussianBlur86118"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86120" x="-0.36246905" y="-0.24041299" width="1.7249381" height="1.480826">
+      <feGaussianBlur stdDeviation="1.2404612" id="nodemcu-32s-feGaussianBlur86122"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86124" x="-0.35897999" y="-0.23809882" width="1.71796" height="1.4761976">
+      <feGaussianBlur stdDeviation="1.2285208" id="nodemcu-32s-feGaussianBlur86126"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86128" x="-0.35897999" y="-0.23809882" width="1.71796" height="1.4761976">
+      <feGaussianBlur stdDeviation="1.2285208" id="nodemcu-32s-feGaussianBlur86130"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86132" x="-0.35897999" y="-0.23809882" width="1.71796" height="1.4761976">
+      <feGaussianBlur stdDeviation="1.2285208" id="nodemcu-32s-feGaussianBlur86134"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86136" x="-0.35897999" y="-0.23809882" width="1.71796" height="1.4761976">
+      <feGaussianBlur stdDeviation="1.2285208" id="nodemcu-32s-feGaussianBlur86138"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86140" x="-0.35897999" y="-0.23809882" width="1.71796" height="1.4761976">
+      <feGaussianBlur stdDeviation="1.2285208" id="nodemcu-32s-feGaussianBlur86142"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86144" x="-0.35897999" y="-0.23809882" width="1.71796" height="1.4761976">
+      <feGaussianBlur stdDeviation="1.2285208" id="nodemcu-32s-feGaussianBlur86146"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86148" x="-0.35897999" y="-0.23809882" width="1.71796" height="1.4761976">
+      <feGaussianBlur stdDeviation="1.2285208" id="nodemcu-32s-feGaussianBlur86150"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86152" x="-0.52639738" y="-0.34914089" width="2.0527948" height="1.6982818">
+      <feGaussianBlur stdDeviation="1.8014656" id="nodemcu-32s-feGaussianBlur86154"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86156" x="-0.52639738" y="-0.34914089" width="2.0527948" height="1.6982818">
+      <feGaussianBlur stdDeviation="1.8014656" id="nodemcu-32s-feGaussianBlur86158"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86160" x="-0.52639738" y="-0.34914089" width="2.0527948" height="1.6982818">
+      <feGaussianBlur stdDeviation="1.8014656" id="nodemcu-32s-feGaussianBlur86162"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86164" x="-0.52639738" y="-0.34914089" width="2.0527948" height="1.6982818">
+      <feGaussianBlur stdDeviation="1.8014656" id="nodemcu-32s-feGaussianBlur86166"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86168" x="-0.52639738" y="-0.34914089" width="2.0527948" height="1.6982818">
+      <feGaussianBlur stdDeviation="1.8014656" id="nodemcu-32s-feGaussianBlur86170"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86172" x="-0.52639738" y="-0.34914089" width="2.0527948" height="1.6982818">
+      <feGaussianBlur stdDeviation="1.8014656" id="nodemcu-32s-feGaussianBlur86174"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86176" x="-0.52639738" y="-0.34914089" width="2.0527948" height="1.6982818">
+      <feGaussianBlur stdDeviation="1.8014656" id="nodemcu-32s-feGaussianBlur86178"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86180" x="-84.571053" y="-0.29828617" width="170.14211" height="1.5965723">
+      <feGaussianBlur stdDeviation="1.158474" id="nodemcu-32s-feGaussianBlur86182"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86184" x="-84.571053" y="-0.29828617" width="170.14211" height="1.5965723">
+      <feGaussianBlur stdDeviation="1.158474" id="nodemcu-32s-feGaussianBlur86186"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86188" x="-86.585219" y="-0.30792871" width="174.17044" height="1.6158574">
+      <feGaussianBlur stdDeviation="1.1959878" id="nodemcu-32s-feGaussianBlur86190"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86192" x="-86.585219" y="-0.30792871" width="174.17044" height="1.6158574">
+      <feGaussianBlur stdDeviation="1.1959878" id="nodemcu-32s-feGaussianBlur86194"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86196" x="-94.043305" y="-0.34363324" width="189.08661" height="1.6872665">
+      <feGaussianBlur stdDeviation="1.3348946" id="nodemcu-32s-feGaussianBlur86198"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86200" x="-94.043305" y="-0.34363324" width="189.08661" height="1.6872665">
+      <feGaussianBlur stdDeviation="1.3348946" id="nodemcu-32s-feGaussianBlur86202"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86204" x="-96.364196" y="-0.35474418" width="193.72839" height="1.7094884">
+      <feGaussianBlur stdDeviation="1.3781213" id="nodemcu-32s-feGaussianBlur86206"></feGaussianBlur>
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter86208" x="-96.364196" y="-0.35474418" width="193.72839" height="1.7094884">
+      <feGaussianBlur stdDeviation="1.3781213" id="nodemcu-32s-feGaussianBlur86210"></feGaussianBlur>
+    </filter>
+    <rect id="nodemcu-32s-p" width="8" height="8" x="0" y="0"></rect>
+    <filter style="color-interpolation-filters:sRGB" id="nodemcu-32s-filter4483" x="-0.62541216" y="-0.62541216" width="2.2508243" height="2.2508243">
+      <feGaussianBlur stdDeviation="1.9759984" id="nodemcu-32s-feGaussianBlur4485"></feGaussianBlur>
+    </filter>
+  
+<radialGradient id="authored-a-pad-face" gradientUnits="objectBoundingBox" cx="0.42" cy="0.38" r="0.72">
+<stop offset="0" stop-color="#f0e6c2"></stop><stop offset="1" stop-color="#a18a52"></stop>
+</radialGradient>
+<linearGradient id="authored-a-sd-lid" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#d5d7da"></stop><stop offset="0.55" stop-color="#b4b7bb"></stop><stop offset="1" stop-color="#85888d"></stop>
+</linearGradient>
+<g id="part-chip-0201-empty"><g id="authored-a-chip-0201-empty" transform="translate(17733.24 56.296)"><rect x="-2.815" y="-1.056" width="5.137" height="6.333" rx="0.704" fill="#e2e3e5"></rect><rect x="6.122" y="-1.056" width="5.137" height="6.333" rx="0.704" fill="#e2e3e5"></rect></g></g><g id="part-connector-usb-c"><g id="authored-a-connector-usb-c" transform="translate(2167.396 56.296)"><g transform="translate(1.407 1.407) scale(0.98630 0.98881)" opacity="0.45"><path d="M 4.504 0 L 14.074 0 L 14.074 2.815 L 21.111 2.815 L 21.111 0 L 95.703 0 Q 102.74 0 102.74 7.037 L 102.74 118.785 Q 102.74 125.822 95.703 125.822 L 21.111 125.822 L 21.111 123.007 L 14.074 123.007 L 14.074 125.822 L 4.504 125.822 Q 2.393 125.822 2.393 123.71 L 2.393 2.111 Q 2.393 0 4.504 0 Z" fill="#4d4d4d"></path></g><rect x="0" y="57.281" width="5.63" height="4.222" fill="#c0c0c0"></rect><rect x="0" y="64.318" width="5.63" height="4.222" fill="#c0c0c0"></rect><rect x="0" y="50.244" width="5.63" height="4.222" fill="#c0c0c0"></rect><rect x="0" y="71.355" width="5.63" height="4.222" fill="#c0c0c0"></rect><rect x="0" y="43.207" width="5.63" height="4.222" fill="#c0c0c0"></rect><rect x="0" y="78.392" width="5.63" height="4.222" fill="#c0c0c0"></rect><rect x="0" y="36.17" width="5.63" height="4.222" fill="#c0c0c0"></rect><rect x="0" y="85.429" width="5.63" height="4.222" fill="#c0c0c0"></rect><rect x="0" y="24.207" width="5.63" height="8.444" fill="#c0c0c0"></rect><rect x="0" y="93.17" width="5.63" height="8.444" fill="#c0c0c0"></rect><rect x="0" y="12.948" width="5.63" height="8.444" fill="#c0c0c0"></rect><rect x="0" y="104.429" width="5.63" height="8.444" fill="#c0c0c0"></rect><path d="M 4.504 0 L 14.074 0 L 14.074 2.815 L 21.111 2.815 L 21.111 0 L 95.703 0 Q 102.74 0 102.74 7.037 L 102.74 118.785 Q 102.74 125.822 95.703 125.822 L 21.111 125.822 L 21.111 123.007 L 14.074 123.007 L 14.074 125.822 L 4.504 125.822 Q 2.393 125.822 2.393 123.71 L 2.393 2.111 Q 2.393 0 4.504 0 Z" fill="#cccccc"></path><rect x="2.393" y="2.111" width="5.911" height="121.599" fill="#a9a9a9"></rect><rect x="8.304" y="4.222" width="0.704" height="117.377" fill="#b0b0b0"></rect><rect x="3.237" y="22.589" width="4.222" height="21.815" fill="#333333"></rect><rect x="3.237" y="81.418" width="4.222" height="21.815" fill="#333333"></rect><rect x="19.704" y="57.563" width="1.407" height="10.696" fill="#333333"></rect><rect x="19.704" y="57.563" width="5.63" height="1.407" fill="#333333"></rect><rect x="19.704" y="66.852" width="5.63" height="1.407" fill="#333333"></rect><rect x="14.074" y="2.815" width="7.037" height="1.126" fill="#949494"></rect><rect x="14.074" y="121.881" width="7.037" height="1.126" fill="#949494"></rect><rect x="100.77" y="4.222" width="1.126" height="117.377" fill="#b0b0b0"></rect><rect x="9.852" y="1.407" width="84.444" height="1.267" fill="#ffffff" opacity="0.2"></rect></g></g><g id="part-header-pad-keyhole-13"><g id="authored-a-header-pad-keyhole-13" transform="translate(4925.9 56.296)"><rect x="-10.837" y="9.148" width="21.674" height="8.585" fill="#000000" opacity="0"></rect><path d="M -10.837 -17.733 L -6.474 -17.733 A 6.474 6.474 0 0 0 6.474 -17.733 L 10.837 -17.733 L 10.837 -1.689 A 10.837 10.837 0 0 1 -10.837 -1.689 Z" fill="url(#authored-a-pad-face)"></path><circle cx="0" cy="0" r="6.474" fill="#1a1a1a"></circle><path d="M -6.474 0 A 6.474 6.474 0 0 0 6.474 0" fill="none" stroke="#a4a39b" stroke-width="1.267"></path><rect x="-10.837" y="-16.044" width="1.267" height="14.355" fill="#ffffff" opacity="0.16"></rect></g></g><g id="part-pad-shell-tab"><g id="authored-a-pad-shell-tab" transform="translate(3349.612 56.296)"><rect x="-12.315" y="-8.444" width="24.63" height="16.889" rx="4.222" fill="url(#authored-a-pad-face)"></rect><rect x="-9.148" y="-3.167" width="18.296" height="6.333" rx="9.148" fill="#999999"></rect><rect x="-9.148" y="-3.167" width="18.296" height="1.9" rx="0.95" fill="#ffffff" opacity="0.22"></rect></g></g><g id="part-pad-square-22"><g id="authored-a-pad-square-22" transform="translate(3546.648 56.296)"><rect x="-15.481" y="-15.481" width="30.963" height="30.963" rx="4.335" fill="url(#authored-a-pad-face)"></rect><rect x="-15.481" y="-15.481" width="3.716" height="30.963" fill="#ffffff" opacity="0.16"></rect></g></g><g id="part-pad-test-14"><g id="authored-a-pad-test-14" transform="translate(3152.576 56.296)"><circle cx="0" cy="0" r="9.852" fill="url(#authored-a-pad-face)"></circle></g></g></defs><g transform="translate(12 24.693)"><g transform="scale(0.727)"><g transform="translate(0 359.731) rotate(-90)"><path d="M 11.259 0 L 11.259 0 A 7.037 7.037 0 0 0 25.333 0 L 47.007 0 A 7.037 7.037 0 0 0 61.081 0 L 82.755 0 A 7.037 7.037 0 0 0 96.829 0 L 118.503 0 A 7.037 7.037 0 0 0 132.577 0 L 154.251 0 A 7.037 7.037 0 0 0 168.325 0 L 189.999 0 A 7.037 7.037 0 0 0 204.073 0 L 225.747 0 A 7.037 7.037 0 0 0 239.821 0 L 261.495 0 A 7.037 7.037 0 0 0 275.569 0 L 297.243 0 A 7.037 7.037 0 0 0 311.317 0 L 332.991 0 A 7.037 7.037 0 0 0 347.065 0 L 348.472 0 A 11.259 11.259 0 0 1 359.731 11.259 L 359.731 242.073 A 11.259 11.259 0 0 1 348.472 253.332 L 347.065 253.332 A 7.037 7.037 0 0 0 332.991 253.332 L 311.317 253.332 A 7.037 7.037 0 0 0 297.243 253.332 L 275.569 253.332 A 7.037 7.037 0 0 0 261.495 253.332 L 239.821 253.332 A 7.037 7.037 0 0 0 225.747 253.332 L 204.073 253.332 A 7.037 7.037 0 0 0 189.999 253.332 L 168.325 253.332 A 7.037 7.037 0 0 0 154.251 253.332 L 132.577 253.332 A 7.037 7.037 0 0 0 118.503 253.332 L 96.829 253.332 A 7.037 7.037 0 0 0 82.755 253.332 L 61.081 253.332 A 7.037 7.037 0 0 0 47.007 253.332 L 25.333 253.332 A 7.037 7.037 0 0 0 11.259 253.332 L 11.259 253.332 A 11.259 11.259 0 0 1 0 242.073 L 0 11.259 A 11.259 11.259 0 0 1 11.259 0 Z" fill="#7d437a" stroke="#442443" stroke-width="1"/><g class="bpad sys" data-slot="L1" data-gpio="16" data-caps="uart" data-labels="TX IO16" data-note="TX" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4585.8722 179.3028) rotate(180 4925.9 56.296)"/><circle class="ring" cx="340.028" cy="235.599" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad pwr" data-slot="R1" data-gpio="" data-caps="" data-labels="5V" data-note="5V power input for the board" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4585.8722 -38.5628)"/><circle class="ring" cx="340.028" cy="17.733" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad sys" data-slot="L2" data-gpio="17" data-caps="uart" data-labels="RX IO17" data-note="RX" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4621.6201 179.3028) rotate(180 4925.9 56.296)"/><circle class="ring" cx="304.28" cy="235.599" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad pwr" data-slot="R2" data-gpio="" data-caps="" data-labels="GND" data-note="Ground connection" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4621.6201 -38.5628)"/><circle class="ring" cx="304.28" cy="17.733" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad safe" data-slot="L3" data-gpio="0" data-caps="adc" data-labels="IO0 GP0" data-note="GPIO, ADC pin" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4657.3681 179.3028) rotate(180 4925.9 56.296)"/><circle class="ring" cx="268.532" cy="235.599" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad pwr" data-slot="R3" data-gpio="" data-caps="" data-labels="3V3 3.3V" data-note="3.3V power output for peripherals" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4657.3681 -38.5628)"/><circle class="ring" cx="268.532" cy="17.733" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad safe" data-slot="L4" data-gpio="1" data-caps="adc" data-labels="IO1 GP1" data-note="GPIO, ADC pin" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4693.116 179.3028) rotate(180 4925.9 56.296)"/><circle class="ring" cx="232.784" cy="235.599" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad safe" data-slot="R4" data-gpio="20" data-caps="" data-labels="IO20 GP20" data-note="GPIO" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4693.116 -38.5628)"/><circle class="ring" cx="232.784" cy="17.733" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad safe" data-slot="L5" data-gpio="2" data-caps="adc" data-labels="IO2 GP2" data-note="GPIO, ADC pin" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4728.864 179.3028) rotate(180 4925.9 56.296)"/><circle class="ring" cx="197.036" cy="235.599" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad safe" data-slot="R5" data-gpio="19" data-caps="" data-labels="IO19 GP19" data-note="GPIO" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4728.864 -38.5628)"/><circle class="ring" cx="197.036" cy="17.733" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad safe" data-slot="L6" data-gpio="3" data-caps="adc" data-labels="IO3 GP3" data-note="GPIO, ADC pin" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4764.612 179.3028) rotate(180 4925.9 56.296)"/><circle class="ring" cx="161.288" cy="235.599" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad safe" data-slot="R6" data-gpio="18" data-caps="" data-labels="IO18 GP18" data-note="GPIO" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4764.612 -38.5628)"/><circle class="ring" cx="161.288" cy="17.733" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad warn" data-slot="L7" data-gpio="4" data-caps="adc" data-labels="IO4 GP4" data-note="GPIO, ADC pin" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4800.3599 179.3028) rotate(180 4925.9 56.296)"/><circle class="ring" cx="125.54" cy="235.599" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad warn" data-slot="R7" data-gpio="15" data-caps="" data-labels="IO15 GP15" data-note="GPIO, LED" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4800.3599 -38.5628)"/><circle class="ring" cx="125.54" cy="17.733" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad warn" data-slot="L8" data-gpio="5" data-caps="adc" data-labels="IO5 GP5" data-note="GPIO, ADC pin" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4836.1079 179.3028) rotate(180 4925.9 56.296)"/><circle class="ring" cx="89.792" cy="235.599" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad safe" data-slot="R8" data-gpio="14" data-caps="" data-labels="IO14 GP14" data-note="GPIO" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4836.1079 -38.5628)"/><circle class="ring" cx="89.792" cy="17.733" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad warn" data-slot="L9" data-gpio="6" data-caps="adc" data-labels="IO6 GP6" data-note="GPIO, ADC pin" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4871.8558 179.3028) rotate(180 4925.9 56.296)"/><circle class="ring" cx="54.044" cy="235.599" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad warn" data-slot="R9" data-gpio="9" data-caps="" data-labels="IO9 GP9" data-note="GPIO, Boot" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4871.8558 -38.5628)"/><circle class="ring" cx="54.044" cy="17.733" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad warn" data-slot="L10" data-gpio="7" data-caps="" data-labels="IO7 GP7" data-note="GPIO" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4907.6038 179.3028) rotate(180 4925.9 56.296)"/><circle class="ring" cx="18.296" cy="235.599" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><g class="bpad warn" data-slot="R10" data-gpio="8" data-caps="" data-labels="IO8 GP8" data-note="GPIO, RGB LED" tabindex="0"><use href="#part-header-pad-keyhole-13" transform="translate(-4907.6038 -38.5628)"/><circle class="ring" cx="18.296" cy="17.733" r="22.166" fill="none" stroke="none" style="stroke-width:3.901"/></g><clipPath id="outside-esp32-c6-super-mini" clipPathUnits="userSpaceOnUse"><path clip-rule="evenodd" d="M -5629.6 -5629.6 H 5629.6 V 5629.6 H -5629.6 Z M 0 0 H 359.731 V 253.332 H 0 Z"/></clipPath><g clip-path="url(#outside-esp32-c6-super-mini)"><use href="#part-connector-usb-c" transform="translate(-1892.9529 6.7553)"/></g><use href="#part-pad-test-14" transform="translate(-3072.6356 142.1474)"/><use href="#part-pad-test-14" transform="translate(-3084.88 45.1775)"/><use href="#part-pad-test-14" transform="translate(-3057.7171 32.3702)"/><use href="#part-pad-test-14" transform="translate(-3097.6873 -2.5333)"/><use href="#part-pad-test-14" transform="translate(-3133.1538 -2.2518)"/><use href="#part-pad-square-22" transform="translate(-3233.2205 39.5474)"/><use href="#part-pad-square-22" transform="translate(-3232.3761 99.0805)"/><use href="#part-chip-0201-empty" transform="translate(-17509.3233 27.4449)"/><use href="#part-pad-shell-tab" transform="translate(-3007.6139 128.7766)"/><use href="#part-pad-shell-tab" transform="translate(-3007.6139 10.555)"/><use href="#part-pad-shell-tab" transform="translate(-3063.9099 128.7766)"/><use href="#part-pad-shell-tab" transform="translate(-3063.9099 10.555)"/><text x="287.6726" y="95.8439" transform="rotate(90 287.6726 95.8439)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="14.7777" fill="#b3b3b3">B+</text><text x="287.6726" y="155.377" transform="rotate(90 287.6726 155.377)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="14.7777" fill="#b3b3b3">B-</text><text x="191.4064" y="126.666" transform="rotate(90 191.4064 126.666)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="16.1851" fill="#b3b3b3">Super Mini</text><text x="164.6658" y="126.666" transform="rotate(90 164.6658 126.666)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="16.1851" fill="#b3b3b3">ESP32-C6</text><text x="340.0278" y="32.0887" transform="rotate(180 340.0278 32.0887)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">5V</text><text x="340.0278" y="220.8211" transform="rotate(360 340.0278 220.8211)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">16</text><text x="304.2799" y="32.0887" transform="rotate(180 304.2799 32.0887)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">GND</text><text x="304.2799" y="220.8211" transform="rotate(360 304.2799 220.8211)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">17</text><text x="268.5319" y="32.0887" transform="rotate(180 268.5319 32.0887)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">3V3</text><text x="268.5319" y="220.8211" transform="rotate(360 268.5319 220.8211)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">0</text><text x="232.784" y="32.0887" transform="rotate(180 232.784 32.0887)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">20</text><text x="232.784" y="220.8211" transform="rotate(360 232.784 220.8211)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">1</text><text x="197.036" y="32.0887" transform="rotate(180 197.036 32.0887)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">19</text><text x="197.036" y="220.8211" transform="rotate(360 197.036 220.8211)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">2</text><text x="161.288" y="32.0887" transform="rotate(180 161.288 32.0887)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">18</text><text x="161.288" y="220.8211" transform="rotate(360 161.288 220.8211)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">3</text><text x="125.5401" y="32.0887" transform="rotate(180 125.5401 32.0887)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">15</text><text x="125.5401" y="220.8211" transform="rotate(360 125.5401 220.8211)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">4</text><text x="89.7921" y="32.0887" transform="rotate(180 89.7921 32.0887)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">14</text><text x="89.7921" y="220.8211" transform="rotate(360 89.7921 220.8211)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">5</text><text x="54.0442" y="32.0887" transform="rotate(180 54.0442 32.0887)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">9</text><text x="54.0442" y="220.8211" transform="rotate(360 54.0442 220.8211)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">6</text><text x="18.2962" y="32.0887" transform="rotate(180 18.2962 32.0887)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">8</text><text x="18.2962" y="220.8211" transform="rotate(360 18.2962 220.8211)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">7</text><text x="79.9403" y="180.1472" transform="rotate(360 79.9403 180.1472)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">23</text><text x="67.6959" y="118.0809" transform="rotate(360 67.6959 118.0809)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">22</text><text x="94.8588" y="104.1476" transform="rotate(360 94.8588 104.1476)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">21</text><text x="54.8886" y="70.5107" transform="rotate(360 54.8886 70.5107)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">12</text><text x="19.4221" y="70.5107" transform="rotate(360 19.4221 70.5107)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-weight="700" font-size="11.9629" fill="#b3b3b3">13</text></g></g></g></svg>
