@@ -23,6 +23,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
         env:
           GIT_DEFAULT_HASH: sha256
 
@@ -116,6 +118,14 @@ jobs:
       - name: Configure GitHub Pages
         if: github.ref == 'refs/heads/main'
         uses: actions/configure-pages@v6
+
+      - name: Generate /api/v1/status.json
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: kreier/status-api/.github/actions/generate-status@main
+        with:
+          site_dir: 'web'
+          build_type: 'static'
+          source_path: 'web'
 
       - name: Upload GitHub Pages artifact
         if: github.ref == 'refs/heads/main'
